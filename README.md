@@ -1,4 +1,5 @@
 # Dashboard_creation
+
 # Sales Intelligence & Analytics Dashboard
 
 A data analytics and business intelligence project built with Python that transforms raw Superstore sales data into meaningful business insights through KPI analysis, interactive visualizations, time-series forecasting, machine learning predictions, and automated insight generation.
@@ -138,6 +139,10 @@ It enables users to analyze historical sales performance, identify important tre
 
 ## 📸 Screenshots
 
+### 📊 Dataset
+
+![Dataset](screenshots/Dataset.png)
+
 ### 📈 Monthly Sales Trend
 
 ![Monthly Sales Trend](screenshots/monthly-sales-trend.png)
@@ -158,31 +163,22 @@ It enables users to analyze historical sales performance, identify important tre
 
 ![ML Prediction](screenshots/ml-prediction.png)
 
-### 💡 Business Insights
-
-![Insights](screenshots/insights.png)
-
 ---
 
 ## 🏗️ Project Architecture
 
 ```text
-sales-intelligence-dashboard/
-│
-├── data/
-│   └── Sample - Superstore.csv
-│
-├── notebooks/
-│   └── superstore_analysis.ipynb
+Dashboard_creation/
 │
 ├── screenshots/
+│   ├── Dataset.png
 │   ├── monthly-sales-trend.png
 │   ├── region-month-heatmap.png
 │   ├── top-products.png
 │   ├── sales-forecast.png
-│   ├── ml-prediction.png
-│   └── insights.png
+│   └── ml-prediction.png
 │
+├── salesintelligence.ipynb
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -234,7 +230,7 @@ The project was tested across the complete analytics workflow:
 * Plotly visualization rendering
 * Complete notebook execution
 
-The notebook was tested in both Google Colab and VS Code environments.
+The notebook was executed and validated in Google Colab.
 
 ---
 
@@ -243,8 +239,8 @@ The notebook was tested in both Google Colab and VS Code environments.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/sales-intelligence-dashboard.git
-cd sales-intelligence-dashboard
+git clone https://github.com/Pavithrapavi25/Dashboard_creation.git
+cd Dashboard_creation
 ```
 
 ### 2. Create Virtual Environment
@@ -278,7 +274,7 @@ jupyter notebook
 Open:
 
 ```text
-notebooks/superstore_analysis.ipynb
+salesintelligence.ipynb
 ```
 
 ### 5. Run in VS Code
@@ -286,6 +282,7 @@ notebooks/superstore_analysis.ipynb
 * Open the project folder in VS Code
 * Install Python and Jupyter extensions
 * Select the `venv` kernel
+* Open `salesintelligence.ipynb`
 * Run all notebook cells
 
 ---
@@ -309,11 +306,8 @@ ipykernel
 ## ⚙️ Environment Notes
 
 * No API keys or secrets are required
-* Dataset should be placed inside:
-
-```text
-data/Sample - Superstore.csv
-```
+* The project uses the Sample Superstore Sales Dataset
+* The notebook can be executed using Google Colab or locally using Jupyter/VS Code
 
 For Plotly rendering in VS Code:
 
@@ -339,7 +333,7 @@ Run the notebook locally using the Jupyter extension.
 Export the notebook using:
 
 ```bash
-jupyter nbconvert --to html notebooks/superstore_analysis.ipynb
+jupyter nbconvert --to html salesintelligence.ipynb
 ```
 
 ### Option 4 — Streamlit Dashboard
